@@ -1,0 +1,38 @@
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    background-color: peachpuff;
+}
+.navbar h2{
+    font-size: 17px;
+    padding-left: 10px;
+    cursor: pointer;
+}
+.navbar-menu{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 10px;
+}
+.login{
+    padding-right: 10px;
+    font-weight: 500;
+}
+.login-button{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    background-color: rgb(129, 53, 53);
+    color: papayawhip;
+    border-radius: 50px;
+    width: 75px;
+    padding: 10px;
+    border: none;
+    text-decoration: none;
+    
+}
+.login-button:hover{
+    background-color: peachpuff;
+    color: rgb(129, 53, 53);
+    transition: 0.2s ease;
+}
